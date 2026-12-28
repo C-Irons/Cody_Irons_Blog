@@ -3,50 +3,82 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cody's Blog</title>
-<meta name="claude:search" content="Home page of a personal project blog with a workshop theme. Visitors choose between computer and AI projects or practical projects, each on its own page. It has a bright blue pegboard header with drawn tools and two large picture panels. Also called a maker blog or portfolio site.">
-<meta name="description" content="Cool things I've done, and things I'm still working on.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Gabarito:wght@600;800&display=swap">
+<title>Cody Irons</title>
+<meta name="claude:search" content="Portfolio website for Cody Irons, showing computer and AI projects and practical woodworking projects, with a featured wedding arch. Visitors browse projects and find how to get in touch about hiring. Clean white design with serif headings, large pictures and navy details. Also called a personal site or blog.">
+<meta name="description" content="Projects by Cody Irons, from AI to practical woodworking.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Source+Sans+3:wght@400;600&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
+<header class="bar">
   <nav>
     <a href="index.html" aria-current="page">Home</a>
     <a href="computer-ai.html">Computer and AI</a>
     <a href="practical.html">Practical</a>
   </nav>
-  <div class="hero">
-    <div>
-      <h1>Cody's Blog</h1>
-      <p>Cool things I've done, and things I'm still working on.</p>
-    </div>
-    <img src="images/workshop.svg" alt="Tools hanging on a pegboard above a workbench">
-  </div>
+  <a class="name" href="index.html">Cody Irons</a>
+  <nav>
+    <a href="index.html#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
 </header>
 
-<main class="sections">
-  <h2>Pick a section</h2>
-  <div class="panels">
+<main>
 
-    <a class="panel" href="computer-ai.html">
-      <img src="images/computer.svg" alt="">
-      <h3>Computer and AI projects</h3>
-      <p>Things I've made on a screen.</p>
-    </a>
+  <section class="hero">
+    <img src="images/arch-hero.jpg" alt="3D design of a timber wedding arch with cream and blush flowers">
+    <div>
+      <h1>From AI projects to practical woodworking</h1>
+      <p>I'm Cody Irons. This is my work, finished and in progress.</p>
+      <a class="button" href="#work">See my work</a>
+    </div>
+  </section>
 
-    <a class="panel" href="practical.html">
-      <img src="images/bike.svg" alt="">
-      <h3>Practical projects</h3>
-      <p>Things I've made or fixed by hand.</p>
-    </a>
+  <section id="work" class="band">
+    <div class="tiles">
 
-  </div>
+      <a class="tile" href="computer-ai.html">
+        <img src="images/arch-wire.jpg" alt="Line drawing of the wedding arch from its 3D model">
+        <h2>Computer and AI</h2>
+        <p>Digital work, including designs made with the help of AI.</p>
+      </a>
+
+      <a class="tile" href="practical.html">
+        <img src="images/arch-frame-photo.jpg" alt="Timber frame of the wedding arch laid out on a lawn">
+        <h2>Practical</h2>
+        <p>Woodworking and other things made by hand.</p>
+      </a>
+
+    </div>
+  </section>
+
+  <section class="band panel split">
+    <img src="images/arch-on-steps.jpg" alt="3D design of the arch standing between handrails at the top of some steps">
+    <div>
+      <p class="kind">Featured project</p>
+      <h2>A timber wedding arch</h2>
+      <p>Designed in 3D and laid out in real timber. It's made to stand at the top of a set of steps and comes apart so it can be moved.</p>
+      <a class="link" href="wedding-arch.html">See the wedding arch</a>
+    </div>
+  </section>
+
+  <section id="about" class="band">
+    <h2>About me</h2>
+    <p>I'm Cody. I work on all sorts, from AI to woodworking, and this site is where I keep it together. If you see something you like, I'd be glad to hear about your project.</p>
+  </section>
+
+  <!-- CONTACT: replace the dashed box with your email or phone number -->
+  <section id="contact" class="band contact">
+    <h2>Have a project in mind?</h2>
+    <p>Tell me what you need, whether it runs on a computer or gets built from timber.</p>
+    <span class="fill">Your email or phone number goes here</span>
+  </section>
+
 </main>
 
 <footer>
-  <p>Cody's Blog</p>
+  <p>Cody Irons</p>
   <a href="https://github.com/C-Irons">GitHub</a>
 </footer>
 
