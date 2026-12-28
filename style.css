@@ -70,11 +70,23 @@ figcaption { margin-top: 10px; color: var(--soft); font-size: 15px; }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
 .pair img { aspect-ratio: 3 / 2; object-fit: cover; }
 
-/* Contact and footer */
+/* Contact band and footer */
 .contact { background: var(--ink); color: #fff; }
 .contact .button { background: #fff; color: var(--ink); }
 .contact .button:hover { background: #dfe6ee; }
-.fill { display: inline-block; margin-top: 24px; padding: 11px 18px; border: 1px dashed #9fb0c8; }
+
+/* Contact form */
+.message { grid-template-columns: 5fr 7fr; align-items: start; }
+.message p { font-size: 20px; }
+form { padding: clamp(22px, 4vw, 44px); background: var(--panel); }
+label { display: block; margin: 20px 0 6px; font-weight: 600; }
+label:first-child { margin-top: 0; }
+input, textarea { display: block; width: 100%; padding: 12px 14px; border: 1px solid #7d8a9b; border-radius: 0; background: #fff; color: var(--ink); font: inherit; }
+textarea { resize: vertical; }
+button.button { border: 0; font: inherit; font-weight: 600; cursor: pointer; }
+.trap { position: absolute; left: -9999px; width: 1px; }
+.message #status { font-size: 17px; }
+.message #status:empty { display: none; }
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; padding-block: 24px; color: var(--soft); }
 footer p { margin: 0; }
 
@@ -82,11 +94,12 @@ footer p { margin: 0; }
   .bar { grid-template-columns: 1fr; justify-items: center; gap: 4px; padding-block: 16px 8px; }
   .bar .name { order: -1; }
   .bar nav { gap: 22px; }
-  .bar nav:last-child { display: none; }
+  .bar { grid-template-columns: auto auto; justify-content: center; column-gap: 22px; }
+  .bar .name { grid-column: 1 / -1; }
   .facts { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 680px) {
-  .tiles, .split, .pair { grid-template-columns: minmax(0, 1fr); }
+  .tiles, .split, .pair, .message { grid-template-columns: minmax(0, 1fr); }
   .hero { display: flex; flex-direction: column-reverse; background: var(--page); }
   .hero img { height: 300px; object-position: 82% 50%; }
   .hero div { position: static; padding-block: 32px 44px; }

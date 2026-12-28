@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Cody Irons</title>
+<meta name="description" content="Send Cody Irons a message about a project.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="bar">
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+  </nav>
+  <a class="name" href="index.html">Cody Irons</a>
+  <nav>
+    <a href="index.html#about">About</a>
+    <a href="contact.html" aria-current="page">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="band split message">
+    <div>
+      <h1>Contact me</h1>
+      <p>Have a project in mind, or a question about something you've seen here? Send me a message and I'll reply by email.</p>
+    </div>
+
+    <!-- FORM: replace YOUR_FORM_ID below with the ID from Formspree.
+         Never put your email address in this file: everyone can read it. -->
+    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <label for="name">Your name</label>
+      <input id="name" name="name" type="text" autocomplete="name" required>
+
+      <label for="email">Your email</label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+
+      <label for="message">Your message</label>
+      <textarea id="message" name="message" rows="7" required></textarea>
+
+      <!-- Hidden box that catches spam robots -->
+      <input class="trap" name="_gotcha" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+      <button class="button" type="submit">Send message</button>
+      <p id="status" role="status"></p>
+    </form>
+  </section>
+
+  <script>
+    // Until the form ID is filled in, say so instead of sending.
+    document.querySelector('form').addEventListener('submit', function (event) {
+      if (this.action.includes('YOUR_FORM_ID')) {
+        event.preventDefault();
+        document.getElementById('status').textContent = "This form isn't switched on yet, so your message was not sent.";
+      }
+    });
+  </script>
+
+
+</main>
+
+<footer>
+  <p>Cody Irons</p>
+  <a href="contact.html">Contact me</a>
+</footer>
+
+</body>
+</html>
