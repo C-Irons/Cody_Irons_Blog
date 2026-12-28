@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 760 540">
+<defs>
+<linearGradient id="st" x2="1" y2="1"><stop stop-color="#f4f7ff"/><stop offset="1" stop-color="#b4c0dc"/></linearGradient>
+<linearGradient id="wd" x2="1"><stop stop-color="#f2c98c"/><stop offset="1" stop-color="#d79b57"/></linearGradient>
+<path id="saw" d="M0 22 L236 0 Q246 0 246 10 L246 78 L12 48 Q0 46 0 36Z"/>
+<path id="grip" fill-rule="evenodd" d="M238-8 L300-16 Q330-16 336 14 L344 74 Q346 98 322 98 L250 92 Q238 90 238 78Z M268 22 Q268 12 278 11 L296 9 Q306 9 308 20 L312 56 Q313 68 302 68 L280 66 Q270 65 270 55Z"/>
+<path id="span" d="M20 0 L20 34 L40 46 L60 34 L60 0 Q84 14 80 44 Q76 66 56 74 L56 190 Q80 200 80 226 Q80 262 40 262 Q0 262 0 226 Q0 200 24 190 L24 74 Q4 66 0 44 Q-4 14 20 0Z"/>
+<path id="drv" d="M14 0 Q30-8 46 0 Q54 6 52 22 L48 92 Q46 104 37 106 L37 206 L42 226 L18 226 L23 206 L23 106 Q14 104 12 92 L8 22 Q6 6 14 0Z"/>
+<path id="ham" d="M0 14 Q26-6 60 2 L118 2 L118-4 L146-4 L146 46 L118 46 L118 40 L88 40 L92 222 Q92 234 77 234 Q62 234 62 222 L66 40 L52 38 Q24 26 0 14Z"/>
+</defs>
+<g fill="#0c2a80" opacity=".45">
+<use xlink:href="#saw" x="34" y="66"/><use xlink:href="#grip" x="34" y="66"/>
+<use xlink:href="#span" x="424" y="54"/><use xlink:href="#drv" x="544" y="60"/></g>
+<!-- saw -->
+<g transform="translate(24 52)"><use xlink:href="#saw" fill="url(#st)"/>
+<path d="M12 48 L246 78 l-9 6-8-8-9 6-8-8-9 6-8-8-9 6-8-8-9 5-8-7-9 5-8-7-9 5-8-7-9 5-8-7-9 5-8-7-9 5-8-7-9 5-8-7-9 5-8-7Z" fill="#b4c0dc"/>
+<path d="M6 24 L238 3" stroke="#fff" stroke-width="4"/>
+<use xlink:href="#grip" fill="#ff5436"/><path d="M322 98 Q346 98 344 74 L336 14 Q332-6 318-12 Q326 40 322 98Z" fill="#c93720"/>
+<circle cx="254" cy="10" r="5" fill="#ffd9cf"/><circle cx="256" cy="76" r="5" fill="#ffd9cf"/></g>
+<!-- spanner -->
+<g transform="translate(414 40)"><use xlink:href="#span" fill="url(#st)"/><circle cx="40" cy="226" r="17" fill="#2456d6"/><path d="M31 82V186" stroke="#fff" stroke-width="4"/><path d="M50 82V186" stroke="#93a2c6" stroke-width="5"/></g>
+<!-- screwdriver -->
+<g transform="translate(534 46)"><use xlink:href="#drv" fill="url(#st)"/><path d="M14 0 Q30-8 46 0 Q54 6 52 22 L48 92 Q46 106 30 106 Q14 106 12 92 L8 22 Q6 6 14 0Z" fill="#ffce3d"/><path d="M40-3 Q54 4 52 22 L48 92 Q46 106 34 106Z" fill="#dc9d12"/><path d="M20 14V88M30 12V92" stroke="#fff3c4" stroke-width="4" stroke-linecap="round"/></g>
+<!-- empty hammer outline -->
+<use xlink:href="#ham" x="606" y="46" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-width="4" stroke-dasharray="11 8" stroke-linecap="round"/>
+<g fill="#dfe6fb"><rect x="642" y="86" width="9" height="16" rx="4"/><rect x="708" y="86" width="9" height="16" rx="4"/></g>
+<!-- bird house being built -->
+<g><path d="M64 540V350L160 262L256 350V540Z" fill="url(#wd)"/>
+<path d="M256 350V540H300V368Z" fill="#a96f35"/>
+<path d="M160 240 L40 350 L56 370 L160 276 L276 382 L320 382Z" fill="#ff5436"/><path d="M160 240 L204 240 L334 366 L320 382 L276 382Z" fill="#c93720"/>
+<path d="M64 404H256M64 462H256" stroke="#c08444" stroke-width="3"/>
+<circle cx="160" cy="400" r="34" fill="#4c2c14"/><path d="M128 412 A34 34 0 0 0 190 416 A40 40 0 0 1 128 412Z" fill="#7b4b24"/>
+<rect x="152" y="452" width="16" height="34" rx="8" fill="#7b4b24"/></g>
+<!-- planks -->
+<g><rect x="330" y="514" width="300" height="26" fill="#d79b57"/><rect x="330" y="514" width="300" height="9" fill="#f7d8a6"/>
+<rect x="350" y="488" width="240" height="26" fill="#c4854a"/><rect x="350" y="488" width="240" height="9" fill="#f2c98c"/>
+<g fill="none" stroke="#8d5a2b" stroke-width="2"><ellipse cx="616" cy="531" rx="8" ry="5"/><ellipse cx="576" cy="505" rx="8" ry="5"/></g></g>
+<!-- hammer lying on planks -->
+<g transform="translate(366 482) rotate(-90)"><path d="M66 40H88L92 222Q92 234 77 234Q62 234 62 222Z" transform="translate(-60 -12)" fill="#ffce3d"/><path d="M66 40L62 222Q62 234 72 234L74 40Z" transform="translate(-60 -12)" fill="#dc9d12"/><path d="M0 14Q26-6 60 2L118 2V-4H146V46H118V40H88L52 38Q24 26 0 14Z" transform="translate(-60 -12)" fill="url(#st)"/></g>
+<!-- mug -->
+<g><path d="M716 456q38 0 38 28t-42 32" fill="none" stroke="#d5dcf0" stroke-width="12"/><path d="M644 434H722V524Q722 540 706 540H660Q644 540 644 524Z" fill="#fff"/><path d="M700 434H722V524Q722 540 706 540H690Q700 500 700 434Z" fill="#c6d0ea"/><ellipse cx="683" cy="434" rx="39" ry="9" fill="#5a3418"/>
+<path d="M668 412q-10-16 2-30t0-30M694 412q-10-16 2-30t0-30" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".55"/></g>
+</svg>
