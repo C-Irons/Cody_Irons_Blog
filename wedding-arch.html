@@ -30,7 +30,12 @@
     <p>An arch for the top of a set of steps, designed in 3D with the help of AI and laid out in real timber.</p>
   </section>
 
-  <img src="images/arch-hero.jpg" alt="3D design of the arch with cream and blush flowers">
+  <section class="band clip">
+    <figure>
+      <video src="clips/arch-build.mp4" poster="clips/arch-build.jpg" width="1280" height="720" aria-label="Animation of the arch going together: posts, back beam, corner braces, front beam, bolts and flowers" muted loop playsinline controls preload="metadata"></video>
+      <figcaption>How the arch goes together, animated from the 3D design.</figcaption>
+    </figure>
+  </section>
 
   <section class="band">
     <dl class="facts">
@@ -40,6 +45,24 @@
       <div><dt>Top beams</dt><dd>Two, 2.9 m long</dd></div>
     </dl>
     <p>These are the sizes in the design.</p>
+  </section>
+
+  <section id="design" class="band contact">
+    <div class="split">
+      <figure>
+        <video src="clips/arch-wipe.mp4" poster="clips/arch-wipe.jpg" width="1280" height="720" aria-label="Animation sliding between the line drawing of the 3D model and the finished look" muted loop playsinline controls preload="metadata"></video>
+        <figcaption>The same 3D model as a line drawing and as a finished picture.</figcaption>
+      </figure>
+      <div>
+        <h2>The AI side</h2>
+        <p>I used AI to help turn the idea into a full 3D model. Because every piece is modelled at its real size, the design could be looked at from any side.</p>
+      </div>
+    </div>
+    <ul class="outcomes">
+      <li><h3>Every piece sized</h3><p>Posts, beams, braces, bolts and screws are all in the model.</p></li>
+      <li><h3>A timber list</h3><p>What to buy, and how long to cut each length.</p></li>
+      <li><h3>Build steps</h3><p>The order to put it together, including where each hole goes.</p></li>
+    </ul>
   </section>
 
   <section id="build" class="band panel split">
@@ -53,13 +76,13 @@
     </div>
   </section>
 
-  <section id="design" class="band">
+  <section class="band">
     <h2>How it's designed</h2>
     <p>The posts sit between two beams, held by four long bolts. Take out the bolts and the corner screws, and the arch comes apart to be moved. At the venue it's strapped to solid handrail posts, which keep it upright.</p>
     <div class="pair" style="margin-top: 36px">
       <figure>
-        <img src="images/arch-joint.jpg" alt="Close view of the top corner in the 3D design">
-        <figcaption>The top corner, from the 3D design.</figcaption>
+        <video src="clips/arch-joint.mp4" poster="clips/arch-joint.jpg" width="1280" height="720" aria-label="Animation of the top corner joint going together" muted loop playsinline controls preload="metadata"></video>
+        <figcaption>The top corner going together.</figcaption>
       </figure>
       <figure>
         <img src="images/arch-on-steps.jpg" alt="3D design of the arch strapped between handrails at the top of some steps">
@@ -80,6 +103,19 @@
   <p>Cody Irons</p>
   <a href="contact.html">Contact me</a>
 </footer>
+
+<script>
+  // Play each clip while it is on screen, unless the visitor prefers less motion.
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const watcher = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) entry.target.play().catch(function () {});
+        else entry.target.pause();
+      });
+    }, { threshold: 0.4 });
+    document.querySelectorAll('video').forEach(function (video) { watcher.observe(video); });
+  }
+</script>
 
 </body>
 </html>
