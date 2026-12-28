@@ -84,6 +84,7 @@ video { display: block; width: 100%; height: auto; background: #c3cbd2; }
 .outcomes p { margin-top: 6px; color: #d3dce8; }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
 .pair img { aspect-ratio: 3 / 2; object-fit: cover; }
+.wide img { aspect-ratio: 16 / 9; }
 
 /* Contact band and footer */
 .contact { background: var(--ink); color: #fff; }
