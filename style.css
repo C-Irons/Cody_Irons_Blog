@@ -85,8 +85,6 @@ input, textarea { display: block; width: 100%; padding: 12px 14px; border: 1px s
 textarea { resize: vertical; }
 button.button { border: 0; font: inherit; font-weight: 600; cursor: pointer; }
 .trap { position: absolute; left: -9999px; width: 1px; }
-.message #status { font-size: 17px; }
-.message #status:empty { display: none; }
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; padding-block: 24px; color: var(--soft); }
 footer p { margin: 0; }
 

@@ -30,9 +30,9 @@
       <p>Have a project in mind, or a question about something you've seen here? Send me a message and I'll reply by email.</p>
     </div>
 
-    <!-- FORM: replace YOUR_FORM_ID below with the ID from Formspree.
+    <!-- FORM: messages go to Formspree, which emails them on.
          Never put your email address in this file: everyone can read it. -->
-    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    <form action="https://formspree.io/f/myejopwn" method="POST">
       <label for="name">Your name</label>
       <input id="name" name="name" type="text" autocomplete="name" required>
 
@@ -46,19 +46,8 @@
       <input class="trap" name="_gotcha" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
 
       <button class="button" type="submit">Send message</button>
-      <p id="status" role="status"></p>
     </form>
   </section>
-
-  <script>
-    // Until the form ID is filled in, say so instead of sending.
-    document.querySelector('form').addEventListener('submit', function (event) {
-      if (this.action.includes('YOUR_FORM_ID')) {
-        event.preventDefault();
-        document.getElementById('status').textContent = "This form isn't switched on yet, so your message was not sent.";
-      }
-    });
-  </script>
 
 
 </main>
