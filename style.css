@@ -53,7 +53,10 @@ a { color: inherit; }
 /* Picture beside words */
 .split { display: grid; grid-template-columns: 7fr 5fr; gap: clamp(28px, 5vw, 72px); align-items: center; }
 .link { display: inline-block; margin-top: 18px; padding: 8px 0; font-weight: 600; text-underline-offset: 6px; text-decoration-color: var(--oak); text-decoration-thickness: 2px; }
-.kind { margin: 0 0 10px; color: var(--soft); }
+
+/* Labels on each project */
+.labels { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; padding: 0; list-style: none; }
+.labels li { padding: 3px 12px; border: 1px solid #aab5c2; background: var(--page); font-size: 15px; }
 
 /* Project page */
 .intro { padding-bottom: clamp(32px, 4vw, 52px); }
