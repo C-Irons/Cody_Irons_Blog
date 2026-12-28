@@ -58,6 +58,11 @@ a { color: inherit; }
 .labels { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; padding: 0; list-style: none; }
 .labels li { padding: 3px 12px; border: 1px solid #aab5c2; background: var(--page); font-size: 15px; }
 
+/* About page */
+.about { align-items: start; }
+.about .lead { font-size: 21px; line-height: 1.5; }
+.about p a { text-decoration-color: var(--oak); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+
 /* Project page */
 .intro { padding-bottom: clamp(32px, 4vw, 52px); }
 .intro p { font-size: 20px; }
