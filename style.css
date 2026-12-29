@@ -42,7 +42,7 @@ a { color: inherit; }
 .button:hover { background: #26406a; }
 
 /* Project grid on the home page */
-.projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 44px 32px; margin-top: 32px; }
+.projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 44px 32px; margin-top: 32px; }
 .project { display: block; text-decoration: none; }
 .project img { aspect-ratio: 3 / 2; object-fit: cover; object-position: 50% 30%; margin-bottom: 20px; }
 .project p { margin-top: 8px; color: var(--soft); }
@@ -125,7 +125,10 @@ footer p { margin: 0; }
 }
 @media (max-width: 680px) {
   .split, .pair, .message, .outcomes { grid-template-columns: minmax(0, 1fr); }
-  .shots img { height: 200px; }
+  .shots { grid-auto-flow: row; grid-template-columns: 1fr 1fr; }
+  .shots img { height: 150px; }
+  .shots a:first-child:nth-last-child(odd) { grid-column: 1 / -1; }
+  .shots a:first-child:nth-last-child(odd) img { height: 190px; }
   .card { margin-top: -32px; padding: 28px 18px 0; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
