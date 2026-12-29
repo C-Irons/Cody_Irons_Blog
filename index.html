@@ -7,7 +7,7 @@
 <meta name="claude:search" content="Portfolio website for Cody Irons, showing practical and AI-assisted projects, with a featured wedding arch. Visitors browse projects and find how to get in touch about hiring. Clean white design with serif headings, large pictures and navy details. Also called a personal site or blog.">
 <meta name="description" content="Projects by Cody Irons, from AI to practical woodworking.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Source+Sans+3:wght@400;600&display=swap">
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 
@@ -26,50 +26,46 @@
 
 <main>
 
+  <!-- TOP PICTURES: one <a> for each picture. Copy a line to add another; they share the width equally. -->
   <section class="hero">
-    <img src="images/arch-hero.jpg" alt="3D design of a timber wedding arch with cream and blush flowers">
-    <div>
+    <div class="shots">
+      <a href="wedding-arch.html"><img src="images/arch-hero.jpg" alt="3D design of a timber wedding arch with cream and blush flowers" style="object-position: 84% 50%"></a>
+      <a href="amazonia.html"><img src="images/amazonia-forest.jpg" alt="A rainforest path in the game Amazonia, seen from behind a camera" style="object-position: 80% 50%"></a>
+    </div>
+    <div class="card">
       <h1>From AI projects to practical woodworking</h1>
       <p>I'm Cody Irons, a maker in Nelson, New Zealand. I work with wood and with software.</p>
       <a class="button" href="#work">See my work</a>
     </div>
   </section>
 
-  <section id="work" class="band panel split">
-    <img src="images/arch-on-steps.jpg" alt="3D design of the arch standing between handrails at the top of some steps">
-    <div>
-      <ul class="labels"><li>Practical</li><li>AI-assisted</li></ul>
-      <h2>A timber wedding arch</h2>
-      <p>Designed in 3D with the help of AI and laid out in real timber. It's made to stand at the top of a set of steps, and comes apart so it can be moved.</p>
-      <a class="link" href="wedding-arch.html">See the wedding arch</a>
-    </div>
-  </section>
+  <section id="work" class="band panel">
+    <h2>My projects</h2>
+    <!-- PROJECTS: to add one, copy a block from <a class="project"> to </a>, paste it below,
+         then change the link, picture, labels and words. The grid makes room by itself. -->
+    <div class="projects">
 
-  <section class="band">
-    <div class="tiles">
-
-      <a class="tile" href="wedding-arch.html#design">
-        <img src="images/arch-wire.jpg" alt="Line drawing of the wedding arch from its 3D model">
-        <h2>The design</h2>
-        <p>A full 3D model, with sizes and build steps.</p>
-      </a>
-
-      <a class="tile" href="wedding-arch.html#build">
+      <a class="project" href="wedding-arch.html">
         <img src="images/arch-frame-photo.jpg" alt="Timber frame of the wedding arch laid out on a lawn">
-        <h2>The build</h2>
-        <p>The frame laid out on the lawn.</p>
+        <ul class="labels"><li>Practical</li><li>AI-assisted</li></ul>
+        <h3>A timber wedding arch</h3>
+        <p>Designed in 3D with the help of AI and laid out in real timber.</p>
       </a>
 
-    </div>
-  </section>
+      <a class="project" href="amazonia.html">
+        <img src="images/amazonia-capybaras.jpg" alt="Capybaras on a river bank in the game Amazonia">
+        <ul class="labels"><li>Game</li><li>AI-assisted</li><li>In progress</li></ul>
+        <h3>Amazonia</h3>
+        <p>A wildlife photography game set in the Brazilian rainforest, with an early build to try.</p>
+      </a>
 
+      <a class="project" href="software.html">
+        <img src="images/website.jpg" alt="The home page of this website" style="object-position: 0 0">
+        <ul class="labels"><li>Website</li><li>AI-assisted</li></ul>
+        <h3>This website</h3>
+        <p>Made with the help of AI to show my work in one place.</p>
+      </a>
 
-  <section class="band panel split">
-    <img src="images/amazonia-waterfall.jpg" alt="A waterfall in the game Amazonia">
-    <div>
-      <h2>Software too</h2>
-      <p>I'm making Amazonia, a wildlife photography game set in the Brazilian rainforest, and I made this website.</p>
-      <a class="link" href="software.html">See my software</a>
     </div>
   </section>
 
