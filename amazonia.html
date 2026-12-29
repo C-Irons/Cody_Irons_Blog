@@ -6,7 +6,7 @@
 <title>Amazonia | Cody Irons</title>
 <meta name="description" content="Amazonia, a wildlife photography game set in the Brazilian rainforest, in progress by Cody Irons.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Source+Sans+3:wght@400;600&display=swap">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 
@@ -30,6 +30,7 @@
     <ul class="labels"><li>Game</li><li>AI-assisted</li><li>In progress</li></ul>
     <h1>Amazonia</h1>
     <p>A wildlife photography game set in the Brazilian rainforest. This software project is currently in progress.</p>
+    <a class="button" href="#download">Download for Windows</a>
   </section>
 
   <section class="band clip">
@@ -59,9 +60,30 @@
     </ul>
   </section>
 
+  <section class="band split">
+    <img src="images/amazonia-view-from-the-platform.jpg" alt="Looking across the treetops with the camera in hand">
+    <div>
+      <h2>How it's being made</h2>
+      <p>I direct the game and AI writes the code. I described the game I wanted, down to animals that eat, sleep and behave as they would in the wild. I play each new build, then send back notes on what to change.</p>
+      <p>It's built in the programming language Rust, with its own system for drawing the 3D forest.</p>
+    </div>
+  </section>
+
+  <section class="band panel">
+    <h2>From idea to build 12</h2>
+    <ul class="outcomes steps">
+      <li><h3>The idea</h3><p>On 23 December 2026 I described the game to Claude, an AI: the rainforest, the journal and three lenses you swap by hand.</p></li>
+      <li><h3>First playable build</h3><p>It was ready the same day, with 34 Amazon species and 73 types of plant.</p></li>
+      <li><h3>Play, note, repeat</h3><p>By 27 December there had been 12 builds, each one there to be played and improved.</p></li>
+      <li><h3>Real animal sounds</h3><p>Recordings of animals replaced the made-up sounds, and you can hear which direction they come from.</p></li>
+      <li><h3>Easier to use</h3><p>My notes led to a more readable journal and better autofocus.</p></li>
+      <li><h3>A fuller forest</h3><p>Flowers and fungi to record, longer sunrises and twilight, and more treetop platforms.</p></li>
+    </ul>
+  </section>
+
   <section class="band">
     <div class="pair wide">
-      <figure>
+      <figure class="full">
         <img src="images/amazonia-waterfall.jpg" alt="A waterfall dropping into a pool below a rock wall">
         <figcaption>The waterfall</figcaption>
       </figure>
@@ -69,6 +91,32 @@
         <img src="images/amazonia-camp-at-night.jpg" alt="A thatched camp hut lit by a lamp in the dark forest">
         <figcaption>Camp after dark</figcaption>
       </figure>
+      <figure>
+        <img src="images/amazonia-under-water.jpg" alt="A yellow waterproof camera held under water, with fish ahead">
+        <figcaption>Under water</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD: for a newer build, put its zip in the downloads folder, then change
+       the file name, build number and size in this section. -->
+  <section class="band split panel message" id="download">
+    <div>
+      <h2>Try the early test build</h2>
+      <p>This is test build 12, so expect rough edges. It's free to download.</p>
+      <a class="button" href="downloads/Amazonia-test-build-12.zip" download>Download for Windows</a>
+      <p class="small">Zip file, 19 MB</p>
+    </div>
+    <div>
+      <h3>How to start it</h3>
+      <ol>
+        <li>Right-click the zip file and choose Extract All.</li>
+        <li>Open the new folder and double-click amazonia.exe.</li>
+        <li>Windows may say "Windows protected your PC", because this test build isn't signed. If you're happy to go on, choose More info, then Run anyway.</li>
+        <li>Give the first start a minute or two. It uses about 0.5 GB of space, and later starts are quicker.</li>
+      </ol>
+      <h3>What you need</h3>
+      <p>Windows 10 or 11, and a graphics card with Vulkan or DirectX 12. Sound credits are in Credits.txt inside the zip.</p>
     </div>
   </section>
 

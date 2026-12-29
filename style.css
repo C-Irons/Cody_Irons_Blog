@@ -85,6 +85,16 @@ video { display: block; width: 100%; height: auto; background: #c3cbd2; }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
 .pair img { aspect-ratio: 3 / 2; object-fit: cover; }
 .wide img { aspect-ratio: 16 / 9; }
+.full { grid-column: 1 / -1; }
+.steps { border-color: var(--line); }
+.steps p { color: var(--soft); }
+
+/* Game download */
+#download { scroll-margin-top: 0; }
+#download p { font-size: inherit; }
+#download .small { color: var(--soft); font-size: 15px; }
+ol { margin: 12px 0 32px; padding-left: 22px; }
+ol li { margin-top: 8px; }
 
 /* Contact band and footer */
 .contact { background: var(--ink); color: #fff; }
