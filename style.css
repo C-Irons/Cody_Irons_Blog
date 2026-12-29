@@ -90,6 +90,9 @@ video { display: block; width: 100%; height: auto; background: #c3cbd2; }
 .steps p { color: var(--soft); }
 
 /* Game download */
+.get { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 22px; margin-top: 28px; }
+.get .button, .get p { margin: 0; }
+.get p { font-size: 17px; line-height: 1.4; }
 #download { scroll-margin-top: 0; }
 #download p { font-size: inherit; }
 #download .small { color: var(--soft); font-size: 15px; }
